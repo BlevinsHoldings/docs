@@ -1,0 +1,50 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "palm",
+  "name": "bvhDocs",
+  "colors": {
+    "primary": "#0D9373"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "untitled-page"
+        ]
+      }
+    ]
+  },
+  "description": "Documentation for BVH Processes",
+  "favicon": {
+    "light": "/images/favicon.ico",
+    "dark": "/images/favicon-96.png"
+  },
+  "logo": {
+    "light": "/images/bogflogo.png",
+    "dark": "/images/bogwite.png"
+  },
+  "appearance": {
+    "default": "system"
+  },
+  "background": {
+    "decoration": "gradient"
+  },
+  "fonts": {
+    "family": "Inter",
+    "weight": 300,
+    "format": "woff"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "System Status",
+        "href": "https://status.blevinsholdings.com"
+      },
+      {
+        "label": "Trust Center",
+        "href": "https://trust.blevinscorporation.com"
+      }
+    ]
+  }
+}
